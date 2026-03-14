@@ -1,0 +1,17 @@
+{
+  "name": "アルパカPC 番号スキャナー",
+  "short_name": "番号スキャナー",
+  "description": "商品管理番号をカメラで読み取ってテキスト化するツール",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#111113",
+  "theme_color": "#1a1a1a",
+  "icons": [
+    {
+      "src": "icon-128.png",
+      "sizes": "128x128",
+      "type": "image/png"
+    }
+  ]
+}
